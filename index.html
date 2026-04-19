@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Good Work, Secret Seven — Enid Blyton | Book 6</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap" rel="stylesheet" />
+
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+ 
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-logo">
+      
+      <span class="logo-text">Secret Seven</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home"       class="nav-link active">Home</a></li>
+      <li><a href="#about"      class="nav-link">The Story</a></li>
+      <li><a href="#highlights" class="nav-link">Highlights</a></li>
+      <li><a href="#characters" class="nav-link">Characters</a></li>
+      <li><a href="#author"     class="nav-link">Author</a></li>
+      <li><a href="#contact"    class="nav-link">Contact</a></li>
+    </ul>
+    <a href="https://play.google.com/store/books/details/Enid_Blyton_Good_Work_Secret_Seven?id=cin5c7EbyCMC" class="nav-cta">Get the Book</a>
+    <button class="nav-hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div id="mobile-menu">
+    <button class="mob-close" id="mob-close">✕</button>
+    <ul>
+      <li><a href="#home"       class="mob-link">Home</a></li>
+      <li><a href="#about"      class="mob-link">The Story</a></li>
+      <li><a href="#highlights" class="mob-link">Highlights</a></li>
+      <li><a href="#characters" class="mob-link">Characters</a></li>
+      <li><a href="#author"     class="mob-link">Author</a></li>
+      <li><a href="#reviews"    class="mob-link">Reviews</a></li>
+      <li><a href="#cta"        class="mob-link mob-cta-link">Get the Book</a></li>
+    </ul>
+  </div>
+
+  <!-- ════ §1 HERO ════ -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="hero-series-tag">
+           Secret Seven · Book 6 · Published 1954
+        </p>
+        <h1 class="hero-title">
+          Good Work, <em>Secret Seven!</em>
+        </h1>
+        <p class="hero-tagline">
+          One stolen car. Two frightened children.<br />A dangerous gang. One brilliant disguise.
+        </p>
+     
+        <div class="hero-ctas">
+          <a href="https://play.google.com/store/books/details/Enid_Blyton_Good_Work_Secret_Seven?id=cin5c7EbyCMC"   class="btn btn-primary">Get the Book <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          <a href="https://play.google.com/store/books/details/Enid_Blyton_Good_Work_Secret_Seven?id=cin5c7EbyCMC" class="btn btn-ghost">Read the Story</a>
+        </div>
+        <div class="hero-meta">
+          <div class="meta-item"><span class="meta-num">4.4</span><span class="meta-label">★ Goodreads</span></div>
+          <div class="meta-divider"></div>
+          <div class="meta-item"><span class="meta-num">600M+</span><span class="meta-label">Blyton Books Sold</span></div>
+          <div class="meta-divider"></div>
+          <div class="meta-item"><span class="meta-num">#6</span><span class="meta-label">of 15 Books</span></div>
+        </div>
+      </div>
+
+      <!-- Book Cover -->
+      <div class="hero-book-wrap">
+        <div class="book-shadow"></div>
+        <div class="book-3d" id="book3d">
+          <div class="book-face book-front">
+            
+              <!-- TO USE YOUR OWN COVER:
+              Replace the SVG below with: -->
+              <img src="./assets/images/OIP.jpg" alt="Good Work Secret Seven" class="cover-img" />
+           
+            <!-- <svg viewBox="0 0 280 400" xmlns="http://www.w3.org/2000/svg" class="book-svg">
+              <defs>
+                <linearGradient id="skyG" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" style="stop-color:#0a1f0a"/>
+                  <stop offset="50%" style="stop-color:#1a4a1a"/>
+                  <stop offset="100%" style="stop-color:#2d7a2d"/>
+                </linearGradient>
+                <radialGradient id="fireG" cx="55%" cy="75%" r="35%">
+                  <stop offset="0%" style="stop-color:#7fff7f;stop-opacity:0.35"/>
+                  <stop offset="100%" style="stop-color:#1a4a1a;stop-opacity:0"/>
+                </radialGradient>
+                <filter id="gblur"><feGaussianBlur stdDeviation="5"/></filter>
+              </defs>
+               
+              <rect width="280" height="400" fill="url(#skyG)"/>
+             
+              <ellipse cx="155" cy="295" rx="72" ry="28" fill="url(#fireG)" filter="url(#gblur)"/>
+          
+              <g fill="white" opacity="0.5">
+                <circle cx="20" cy="25" r="1"/><circle cx="55" cy="15" r="0.8"/>
+                <circle cx="100" cy="10" r="1.1"/><circle cx="200" cy="12" r="0.9"/>
+                <circle cx="240" cy="28" r="0.7"/><circle cx="265" cy="18" r="0.6"/>
+                <circle cx="72" cy="38" r="0.6"/><circle cx="170" cy="45" r="0.8"/>
+              </g>
+          
+              <circle cx="218" cy="55" r="22" fill="white" opacity="0.7"/>
+              <circle cx="224" cy="48" r="14" fill="#d0e8d0" opacity="0.4"/>
+       
+              <g fill="#061006">
+                <rect x="0" y="200" width="40" height="100"/><polygon points="0,200 20,175 40,200"/>
+                <rect x="38" y="215" width="30" height="85"/><polygon points="38,215 53,193 68,215"/>
+                <rect x="200" y="195" width="45" height="105"/><polygon points="200,195 222,165 245,195"/>
+                <rect x="243" y="210" width="37" height="90"/><polygon points="243,210 261,188 280,210"/>
+              </g>
+ 
+              <g fill="#0a1a0a">
+                <rect x="0" y="290" width="5" height="42"/><rect x="20" y="288" width="5" height="44"/>
+                <rect x="40" y="290" width="5" height="42"/><rect x="60" y="288" width="5" height="44"/>
+                <rect x="190" y="290" width="5" height="42"/><rect x="210" y="288" width="5" height="44"/>
+                <rect x="230" y="290" width="5" height="42"/><rect x="250" y="288" width="5" height="44"/>
+                <rect x="270" y="290" width="5" height="42"/>
+                <rect x="0" y="292" width="80" height="4"/><rect x="185" y="292" width="95" height="4"/>
+              </g>
+              
+              <g transform="translate(128,238)">
+                <ellipse cx="27" cy="54" rx="30" ry="7" fill="#0d2a0d"/>
+                <line x1="0" y1="52" x2="54" y2="57" stroke="#1a4a1a" stroke-width="7" stroke-linecap="round"/>
+                <line x1="5" y1="57" x2="49" y2="50" stroke="#143814" stroke-width="6" stroke-linecap="round"/>
+                <path d="M14,52 Q9,32 18,16 Q22,28 26,11 Q30,25 32,8 Q36,22 40,19 Q38,33 42,52Z" fill="#4aff4a" opacity="0.6"/>
+                <path d="M18,52 Q14,36 21,24 Q25,32 28,18 Q31,30 35,22 Q33,38 37,52Z" fill="#90ff90" opacity="0.5"/>
+                <path d="M21,52 Q18,40 23,29 Q26,36 28,25 Q31,35 33,52Z" fill="white" opacity="0.4"/>
+              </g>
+        
+              <g transform="translate(65,255)">
+                <path d="M2,46 L58,46 L53,62 L7,62 Z" fill="#1a3a1a"/>
+                <path d="M7,62 Q30,64 53,62" stroke="#2a5a2a" stroke-width="2" fill="none"/>
+                <line x1="53" y1="49" x2="74" y2="39" stroke="#2a5a2a" stroke-width="3" stroke-linecap="round"/>
+                <line x1="7" y1="49" x2="-15" y2="39" stroke="#2a5a2a" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="30" cy="64" r="10" fill="none" stroke="#2a5a2a" stroke-width="3"/>
+                <circle cx="30" cy="64" r="3" fill="#2a5a2a"/>
+ 
+                <ellipse cx="21" cy="27" rx="17" ry="15" fill="#2a6a2a"/>
+                <rect x="8" y="16" width="26" height="28" rx="3" fill="#1a4a1a"/>
+                <circle cx="21" cy="8" r="13" fill="#c8e8c8"/>
+                <ellipse cx="21" cy="-2" rx="17" ry="4" fill="#0a1a0a"/>
+                <rect x="15" y="-10" width="12" height="10" rx="1" fill="#0a1a0a"/>
+                <ellipse cx="15" cy="8" rx="4" ry="3" fill="white" opacity="0.9"/>
+                <ellipse cx="27" cy="8" rx="4" ry="3" fill="white" opacity="0.9"/>
+                <circle cx="15" cy="8" r="2.2" fill="#0a1a0a"/>
+                <circle cx="27" cy="8" r="2.2" fill="#0a1a0a"/>
+                <path d="M13,16 Q21,21 29,16" stroke="#2a6a2a" stroke-width="1.8" fill="none"/>
+                <rect x="4" y="39" width="9" height="11" rx="2" fill="#061006"/>
+                <rect x="30" y="39" width="9" height="11" rx="2" fill="#061006"/>
+              </g>
+           
+              <g transform="translate(202,284)">
+                <ellipse cx="13" cy="11" rx="15" ry="8" fill="#d0e8d0"/>
+                <circle cx="26" cy="5" r="7.5" fill="#d0e8d0"/>
+                <ellipse cx="29" cy="3" rx="3.5" ry="4.5" fill="#b8d8b8"/>
+                <path d="M0,9 Q-11,1 -9,-9" stroke="#d0e8d0" stroke-width="3" fill="none" stroke-linecap="round"/>
+                <circle cx="29" cy="2" r="2.2" fill="#0a1a0a"/>
+              </g>
+              
+              <g fill="white" opacity="0.8">
+                <circle cx="62" cy="80" r="2"/>
+                <line x1="62" y1="80" x2="62" y2="63" stroke="white" stroke-width="1.2"/>
+                <line x1="62" y1="80" x2="75" y2="72" stroke="white" stroke-width="1.2"/>
+                <line x1="62" y1="80" x2="49" y2="72" stroke="white" stroke-width="1.2"/>
+                <line x1="62" y1="80" x2="70" y2="94" stroke="#7fff7f" stroke-width="1.2"/>
+                <line x1="62" y1="80" x2="54" y2="94" stroke="#7fff7f" stroke-width="1.2"/>
+                <circle cx="62" cy="62" r="2.2"/><circle cx="76" cy="71" r="2"/><circle cx="48" cy="71" r="2"/>
+              </g>
+              <g fill="#7fff7f" opacity="0.7">
+                <circle cx="192" cy="98" r="2"/>
+                <line x1="192" y1="98" x2="192" y2="81" stroke="#7fff7f" stroke-width="1.2"/>
+                <line x1="192" y1="98" x2="206" y2="89" stroke="white" stroke-width="1.2"/>
+                <line x1="192" y1="98" x2="178" y2="89" stroke="white" stroke-width="1.2"/>
+                <line x1="192" y1="98" x2="200" y2="112" stroke="white" stroke-width="1.2"/>
+                <line x1="192" y1="98" x2="184" y2="112" stroke="#7fff7f" stroke-width="1.2"/>
+                <circle cx="192" cy="80" r="2.2"/><circle cx="207" cy="88" r="2"/>
+              </g>
+      
+              <rect x="0" y="330" width="280" height="70" fill="#061006"/>
+              <path d="M0,330 Q70,322 140,328 Q210,322 280,330" fill="#0a180a"/>
+   
+              <rect x="0" y="348" width="280" height="52" fill="rgba(0,0,0,0.65)"/>
+              <text x="140" y="366" text-anchor="middle" font-family="Georgia,serif" font-size="8.5" fill="white" letter-spacing="3">GOOD WORK, SECRET SEVEN</text>
+              <line x1="42" y1="372" x2="238" y2="372" stroke="#7fff7f" stroke-width="0.6" opacity="0.6"/>
+              <text x="140" y="382" text-anchor="middle" font-family="Georgia,serif" font-size="7" fill="#90d090" letter-spacing="2.5">ENID BLYTON</text>
+              <text x="140" y="394" text-anchor="middle" font-family="Georgia,serif" font-size="6" fill="#4a8a4a" letter-spacing="2">BOOK SIX</text>
+           
+              <rect x="0" y="0" width="280" height="21" fill="rgba(0,0,0,0.5)"/>
+              <text x="140" y="14" text-anchor="middle" font-family="Georgia,serif" font-size="6.5" fill="#7fff7f" letter-spacing="3.5" opacity="0.9">◈  THE SECRET SEVEN SERIES  ◈</text>
+            </svg> -->
+          </div>
+          <div class="book-face book-spine">
+            <span>Good Work, Secret Seven · Enid Blyton</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ §2 ABOUT ════ -->
+  <section id="about" class="about section">
+    <div class="container">
+      <div class="about-grid">
+
+        <div class="about-visual">
+          <div class="about-shed-card">
+            <div class="shed-header">
+              <span class="shed-icon">🏚️</span>
+              <h3 class="shed-title">The Secret Shed HQ</h3>
+            </div>
+            <p class="shed-desc">Headquarters of the Secret Seven — a garden shed where all meetings are held. Knock, give the password, and show your badge. No password? No entry.</p>
+            <div class="shed-details">
+              <div class="shed-row"><span class="shed-key">Members</span><span class="shed-val">7 + Scamper 🐕</span></div>
+              <div class="shed-row"><span class="shed-key">Setting</span><span class="shed-val">Bonfire Night Week</span></div>
+              <div class="shed-row"><span class="shed-key">Leader</span><span class="shed-val">Peter</span></div>
+            </div>
+          </div>
+        
+        </div>
+
+        <div class="about-text">
+          <p class="section-eyebrow">About the Story</p>
+          <h2 class="section-title">Car Thieves, Bonfire Night <br /><em> A Brilliant Disguise</em></h2>
+          <p class="about-body">
+            It's just one week before Bonfire Night, and the Secret Seven are meeting in Peter's garden shed. The password is <em>"Guy Fawkes"</em> — but trouble arrives before Colin even knocks. Jack's mischievous sister Susie barges in with the password, grinning cheekily. Then Colin arrives with big news: on his way through the dark lane, he found a notebook in the bushes — full of stolen goods.
+          </p>
+          <p class="about-body">
+            Then the real adventure explodes. <strong>Peter and Janet's father's car is stolen — with the two children still sitting in the back!</strong> The terrified pair escape, but now they have two suspects, a clue pointing to a shady café called <strong>Sid's Place</strong>, and the mysterious code: <strong>Q 8061</strong>.
+          </p>
+          <p class="about-body">
+            Peter hatches a brilliantly daring plan — dress himself up as a Guy Fawkes dummy, climb into a wheelbarrow, and be pushed right outside Sid's Café to spy on the villains. And when Scamper races into Colin's summerhouse and sets off the entire stash of fireworks, the adventure reaches its most explosive, unforgettable ending. <em>Good work, Secret Seven!</em>
+          </p>
+          <div class="about-themes">
+            <span class="theme-tag">Mystery</span>
+            <span class="theme-tag">Adventure</span>
+            <span class="theme-tag">Bonfire Night</span>
+            <span class="theme-tag">Car Thieves</span>
+            <span class="theme-tag">Disguise &amp; Spying</span>
+            <span class="theme-tag">Clue Hunting</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ §3 HIGHLIGHTS ════ -->
+  <section id="highlights" class="highlights section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Why This Book Is Special</p>
+        <h2 class="section-titlle">Six Things That Make This<br /><em>Adventure Unforgettable</em></h2>
+      </div>
+      <div class="highlights-grid">
+        <div class="h-card">
+          <div class="h-card-icon">🎇</div>
+          <h3>Set on Bonfire Night</h3>
+          <p>Unlike most Blyton books set in summer, this adventure unfolds in the crisp autumn week before Guy Fawkes Day — fireworks, bonfires, and dark evenings give the story a truly special atmosphere.</p>
+        </div>
+        <div class="h-card">
+          <div class="h-card-icon">🚗</div>
+          <h3>Trapped in a Stolen Car</h3>
+          <p>The story ignites when Peter and Janet's father's car is stolen — with the children still inside. Two villains drive them into the night before they escape. One of Blyton's most genuinely tense moments.</p>
+        </div>
+        <div class="h-card">
+          <div class="h-card-icon">🎭</div>
+          <h3>The Famous Guy Disguise</h3>
+          <p>Peter stuffs himself into old clothes, pulls on a mask and wig, and is pushed in a wheelbarrow right outside Sid's Café to spy on the suspects. The book's cleverest, funniest, most thrilling scene.</p>
+        </div>
+        <div class="h-card">
+          <div class="h-card-icon">🐕</div>
+          <h3>Scamper's Big Accident</h3>
+          <p>The golden spaniel rushes into Colin's summerhouse, knocks over a candle, and ignites the entire cache of fireworks — creating the most chaotic, explosive, laugh-out-loud moment in the whole story.</p>
+        </div>
+        <div class="h-card">
+          <div class="h-card-icon">🔍</div>
+          <h3>Brilliant Clue Chasing</h3>
+          <p>A spectacle case, a mackintosh button, a notebook of stolen goods, and the baffling code "Q 8061" — the Seven piece together evidence with careful detective work that keeps readers guessing.</p>
+        </div>
+        <div class="h-card">
+          <div class="h-card-icon">🎁</div>
+          <h3>A Spectacular Reward</h3>
+          <p>For all their courage and cleverness, the Secret Seven receive a parcel containing two hundred wonderful fireworks of every kind — a warm, joyful ending that makes every reader cheer.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ §4 STORY PREVIEW ════ -->
+  <section id="preview" class="preview section">
+    <div class="container">
+      <div class="preview-inner">
+        <p class="section-eyebrow" style="text-align:center">A Taste of the Adventure</p>
+        <div class="preview-text-block">
+          <div class="preview-chapter">The Meeting — One Week Before Bonfire Night</div>
+          <p class="preview-body">
+            Peter and Janet, their dog Scamper, Pam, Barbara, George, and Jack were all in the shed — waiting for Colin to arrive. It was just one week before Bonfire Night, and the password for this term was <em>"Guy Fawkes."</em>
+          </p>
+          <p class="preview-body">
+            A knock came at the door. "Password?" called Peter sternly. "Guy Fawkes!" came the cheerful reply — and in stepped Susie, Jack's most annoying sister, grinning all over her cheeky face.
+          </p>
+          <p class="preview-body">
+            When Colin finally arrived, breathless and wide-eyed, he had news that made everything else forgotten. On the dark lane he had found a small notebook lying in the bushes — and inside were lists of stolen goods, and two suspicious names. The adventure of the Secret Seven had begun…
+          </p>
+        </div>
+       
+        <div style="text-align:center">
+          <a href="https://play.google.com/store/books/details/Enid_Blyton_Good_Work_Secret_Seven?id=cin5c7EbyCMC" class="btn btn-primary">Read the Full Book <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ §5 CHARACTERS ════ -->
+  <section id="characters" class="characters section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Meet the Gang</p>
+        <h2 class="section-title">The <em>Secret Seven</em> &amp; Their World</h2>
+      </div>
+      <div class="characters-grid">
+
+        <div class="char-card char-leader">
+          <div class="char-avatar" style="background:white">P</div>
+          <div class="char-info">
+            <h3 class="char-name">Peter</h3>
+            <span class="char-role">Leader of the Seven</span>
+            <p class="char-desc">Brave, organised, and sometimes a little bossy — Peter runs the Secret Seven with real authority. In this book he hatches the masterstroke: disguising himself as a Guy Fawkes dummy to spy outside Sid's Café.</p>
+          </div>
+        </div>
+
+        <div class="char-card">
+          <div class="char-avatar" style="background:white">J</div>
+          <div class="char-info">
+            <h3 class="char-name">Janet</h3>
+            <span class="char-role">Peter's Sister · Key Witness</span>
+            <p class="char-desc">One of only two children who actually see the car thieves' faces — making her evidence absolutely vital to the case. Sensible, sharp, and not easily frightened.</p>
+          </div>
+        </div>
+
+        <div class="char-card">
+          <div class="char-avatar" style="background:white">J</div>
+          <div class="char-info">
+            <h3 class="char-name">Jack</h3>
+            <span class="char-role">Member · Fan Favourite</span>
+            <p class="char-desc">Loyal, steady Jack is universally beloved. His biggest headache is his mischievous sister Susie, who starts the book by barging into their meeting with the correct password.</p>
+          </div>
+        </div>
+
+        <div class="char-card">
+          <div class="char-avatar" style="background:white">C</div>
+          <div class="char-info">
+            <h3 class="char-name">Colin</h3>
+            <span class="char-role">Member · The Catalyst</span>
+            <p class="char-desc">Colin kicks the whole adventure off — arriving late with a mysterious notebook found in the dark lane. It is also at Colin's summerhouse that Scamper sets off the legendary fireworks explosion.</p>
+          </div>
+        </div>
+
+        <div class="char-card">
+          <div class="char-avatar" style="background:white">P</div>
+          <div class="char-info">
+            <h3 class="char-name">Pam</h3>
+            <span class="char-role">Member</span>
+            <p class="char-desc">Reliable and always present when needed. Pam is one of the steady members who keeps the group grounded — every one of the Seven is indispensable to the team.</p>
+          </div>
+        </div>
+
+        <div class="char-card">
+          <div class="char-avatar" style="background:white">B</div>
+          <div class="char-info">
+            <h3 class="char-name">Barbara</h3>
+            <span class="char-role">Member</span>
+            <p class="char-desc">Barbara shows up to every meeting and every investigation. Dedication is her defining quality, and the Seven couldn't function without her loyalty and commitment.</p>
+          </div>
+        </div>
+
+        <div class="char-card">
+          <div class="char-avatar" style="background:white">G</div>
+          <div class="char-info">
+            <h3 class="char-name">George</h3>
+            <span class="char-role">Member · Keeper of the Charity Box</span>
+            <p class="char-desc">Quietly dependable George makes sure that money collected during the Guy-in-the-barrow scheme goes to the Sunbeam Box charity — even when a kind old lady donates a whole shilling.</p>
+          </div>
+        </div>
+
+        <div class="char-card char-scamper">
+          <div class="char-avatar char-avatar-emoji">🐕</div>
+          <div class="char-info">
+            <h3 class="char-name">Scamper</h3>
+            <span class="char-role">Golden Spaniel · Honourary Member</span>
+            <p class="char-desc">The beloved golden cocker spaniel who goes everywhere with the Seven. In this book, Scamper's enthusiastic entrance into Colin's summerhouse knocks over the candle — setting off every single firework in one glorious explosion. The Seven always forgive him.</p>
+          </div>
+        </div>
+
+        <div class="char-card char-villain">
+          <div class="char-avatar" style="background:linear-gradient(135deg,#2a5a1a,#508a20)">S</div>
+          <div class="char-info">
+            <h3 class="char-name">Susie</h3>
+            <span class="char-role">Jack's Sister · Uninvited Guest</span>
+            <p class="char-desc">Excluded from the Secret Seven — and she absolutely cannot stand it. Clever, cheeky, and obsessed with embarrassing the group. She opens this story by sneaking in with the correct password and grinning right in their faces. Many readers secretly love her most.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════ §6 AUTHOR ════ -->
+  <section id="author" class="author section">
+    <div class="container">
+      <div class="author-grid">
+        <div class="author-visual">
+          <div class="author-img-frame">
+  
+              <img src="./assets/images/enid-blyton.webp" alt="Enid Blyton" class="author-photo" />
+           
+           
+          </div>
+        </div>
+
+        <div class="author-text">
+          <p class="section-eyebrow">The Author</p>
+          <h2 class="section-titlee">Enid <em>Blyton</em></h2>
+          <p class="about-body">
+            Enid Blyton (1897–1968) was one of the most beloved and prolific children's authors who ever lived. Born in London, she trained as a teacher but devoted herself to writing from early on, publishing her first book in 1922. By the 1950s she was producing upwards of <em>50 books per year</em>.
+          </p>
+          <p class="about-body">
+            Her total output exceeded <em>750 books</em>, selling over 600 million copies worldwide and translated into more than 40 languages. The Secret Seven series ran to 15 books (1949–1963). <em>Good Work, Secret Seven</em> — Book 6, published in 1954 — is celebrated for its unique Bonfire Night setting and the iconic Guy Fawkes disguise scene.
+          </p>
+          <p class="about-body">
+            The Secret Seven were inspired by the real children of Blyton's publisher, who had formed an actual secret society — complete with passwords and badges. The eldest was named Peter, just like the fictional leader.
+          </p>
+          <div class="author-accolades">
+            <div class="accolade">
+              <span class="accolade-num">750+</span>
+              <span class="accolade-label">Books Written</span>
+            </div>
+            <div class="accolade">
+              <span class="accolade-num">600M</span>
+              <span class="accolade-label">Copies Sold</span>
+            </div>
+            <div class="accolade">
+              <span class="accolade-num">40+</span>
+              <span class="accolade-label">Languages</span>
+            </div>
+          </div>
+         
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <!-- ════ §9 CONTACT ════ -->
+  <section id="contact" class="contact section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="section-eyebrow">Get In Touch</p>
+          <h2 class="section-title">Write To <em>Us</em></h2>
+          <p class="contact-desc">For book clubs, school readings, press enquiries, or just to share how much you love the Secret Seven — we'd love to hear from you!</p>
+          
+        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-group">
+            <input type="text"  id="fname"  class="form-input" placeholder=" " required />
+            <label for="fname"  class="form-label">Your Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="femail" class="form-input" placeholder=" " required />
+            <label for="femail" class="form-label">Email Address</label>
+          </div>
+          <div class="form-group">
+            <textarea id="fmsg" class="form-input form-textarea" placeholder=" " required></textarea>
+            <label for="fmsg"  class="form-label">Your Message</label>
+          </div> 
+          <button type="submit" class="btn btn-primary btn-full sendmessagebtn" id="form-submit">
+            <span id="btn-text">Send Message</span>
+            <span id="btn-success" hidden>✓ Sent! Thank you.</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+           
+          <div>
+            <div class="footer-title">Good Work, Secret Seven</div>
+            <div class="footer-sub-line">by Enid Blyton · Book 6 of 15</div>
+          </div>
+        </div>
+        <nav class="footer-nav">
+          <a href="#home">Home</a>
+          <a href="#about">Story</a>
+          <a href="#characters">Characters</a>
+          <a href="#author">Author</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>Designed and Developed By Gopalakrishnan</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
